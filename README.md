@@ -10,7 +10,7 @@
 **Equipo**
 
 Giovanni Alexis Rodríguez González<br>
-Luis Eduardo Jaime Carrillo<br>
+Luis Eduardo Carrillo Jaime<br>
 Esaú Flores Reyes
 
 ##  Descripción
