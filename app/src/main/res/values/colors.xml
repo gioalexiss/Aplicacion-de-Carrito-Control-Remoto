@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="estado_desconectado">#FFD32F2F</color>
+    <color name="estado_conectando">#FFF9A825</color>
+    <color name="estado_conectado">#FF2E7D32</color>
+
+    <color name="rojo_alto">#FFC62828</color>
+    <color name="fondo_video">#FF202020</color>
+    <color name="texto_video">#FFBDBDBD</color>
+
+    <color name="fondo_distancia">#99000000</color>
+    <color name="texto_distancia">#FFFFFFFF</color>
+    <color name="rojo_obstaculo">#FFE53935</color>
+</resources>

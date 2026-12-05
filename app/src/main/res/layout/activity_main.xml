@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:baselineAligned="false"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="230dp"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/titulo_app"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/botonConectar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/boton_conectar" />
+
+            <TextView
+                android:id="@+id/textoEstado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/estado_desconectado"
+                android:textColor="@color/estado_desconectado"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/etiqueta_velocidad"
+                android:textSize="13sp" />
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/grupoVelocidad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:checkedButton="@+id/botonNormal"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <Button
+                    android:id="@+id/botonLento"
+                    style="@style/BotonVelocidad"
+                    android:text="@string/velocidad_lenta" />
+
+                <Button
+                    android:id="@+id/botonNormal"
+                    style="@style/BotonVelocidad"
+                    android:text="@string/velocidad_normal" />
+
+                <Button
+                    android:id="@+id/botonTurbo"
+                    style="@style/BotonVelocidad"
+                    android:text="@string/velocidad_turbo" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/ayuda_wifi"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:id="@+id/panelVideo"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/fondo_video">
+
+            <ImageView
+                android:id="@+id/imagenVideo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_video"
+                android:scaleType="fitCenter" />
+
+            <TextView
+                android:id="@+id/textoSinVideo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:padding="16dp"
+                android:text="@string/video_instrucciones"
+                android:textColor="@color/texto_video" />
+
+            <TextView
+                android:id="@+id/textoDistancia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|start"
+                android:layout_margin="6dp"
+                android:background="@color/fondo_distancia"
+                android:paddingStart="8dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="4dp"
+                android:text="@string/distancia_sin_lectura"
+                android:textColor="@color/texto_distancia"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textoGrabando"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|end"
+                android:layout_margin="6dp"
+                android:background="@color/fondo_distancia"
+                android:paddingStart="8dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="4dp"
+                android:text="@string/indicador_grabando"
+                android:textColor="@color/rojo_obstaculo"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/textoObstaculo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="8dp"
+                android:background="@color/rojo_obstaculo"
+                android:paddingStart="16dp"
+                android:paddingTop="6dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="6dp"
+                android:text="@string/aviso_obstaculo"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/botonRecargarVideo"
+                style="@style/BotonCamara"
+                android:text="@string/boton_recargar_video" />
+
+            <Button
+                android:id="@+id/botonFoto"
+                style="@style/BotonCamara"
+                android:layout_marginStart="4dp"
+                android:text="@string/boton_foto" />
+
+            <Button
+                android:id="@+id/botonGrabar"
+                style="@style/BotonCamara"
+                android:layout_marginStart="4dp"
+                android:text="@string/boton_grabar" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Space
+                android:layout_width="72dp"
+                android:layout_height="72dp" />
+
+            <Button
+                android:id="@+id/botonAdelante"
+                style="@style/BotonCruceta"
+                android:contentDescription="@string/desc_adelante"
+                android:text="@string/flecha_adelante" />
+
+            <Space
+                android:layout_width="72dp"
+                android:layout_height="72dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/botonIzquierda"
+                style="@style/BotonCruceta"
+                android:contentDescription="@string/desc_izquierda"
+                android:text="@string/flecha_izquierda" />
+
+            <Button
+                android:id="@+id/botonAlto"
+                style="@style/BotonCruceta"
+                android:contentDescription="@string/desc_alto"
+                android:text="@string/texto_alto"
+                android:textSize="15sp"
+                app:backgroundTint="@color/rojo_alto" />
+
+            <Button
+                android:id="@+id/botonDerecha"
+                style="@style/BotonCruceta"
+                android:contentDescription="@string/desc_derecha"
+                android:text="@string/flecha_derecha" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Space
+                android:layout_width="72dp"
+                android:layout_height="72dp" />
+
+            <Button
+                android:id="@+id/botonAtras"
+                style="@style/BotonCruceta"
+                android:contentDescription="@string/desc_atras"
+                android:text="@string/flecha_atras" />
+
+            <Space
+                android:layout_width="72dp"
+                android:layout_height="72dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

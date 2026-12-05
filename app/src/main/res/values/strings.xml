@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">RC Car UPIIZ</string>
+
+    <string name="titulo_app">RC Car UPIIZ</string>
+    <string name="boton_conectar">Conectar</string>
+    <string name="boton_cancelar">Cancelar</string>
+    <string name="boton_desconectar">Desconectar</string>
+    <string name="ayuda_wifi">Video: conéctate al Wi-Fi RC_CAR_UPIIZ (clave upiiz2026) y elige \"Mantener conexión\" aunque diga sin internet.</string>
+
+    <string name="estado_desconectado">Desconectado</string>
+    <string name="estado_buscando">Buscando el carro…</string>
+    <string name="estado_conectando">Conectando…</string>
+    <string name="estado_conectado">Conectado al carro</string>
+    <string name="estado_perdida">Se perdió la conexión</string>
+    <string name="estado_reconectando">Se perdió la conexión. Reconectando (%1$d de %2$d)…</string>
+
+    <string name="etiqueta_velocidad">Velocidad:</string>
+    <string name="velocidad_lenta">Lento</string>
+    <string name="velocidad_normal">Normal</string>
+    <string name="velocidad_turbo">Turbo</string>
+
+    <string name="desc_video">Video en vivo de la cámara del carro</string>
+    <string name="video_instrucciones">Conéctate al Wi-Fi RC_CAR_UPIIZ\ny pulsa Recargar video</string>
+    <string name="video_conectando">Conectando con la cámara…</string>
+    <string name="video_error">Sin video.\n¿Estás en el Wi-Fi RC_CAR_UPIIZ?\nPulsa Recargar video</string>
+    <string name="boton_recargar_video">Recargar video</string>
+    <string name="boton_foto">Foto</string>
+    <string name="boton_grabar">Grabar</string>
+    <string name="boton_detener_grabacion">Detener</string>
+    <string name="boton_guardando">Guardando…</string>
+    <string name="indicador_grabando">● REC</string>
+
+    <string name="distancia_cm">Distancia: %1$d cm</string>
+    <string name="distancia_sin_lectura">Distancia: --</string>
+    <string name="aviso_obstaculo">¡Obstáculo!</string>
+
+    <string name="flecha_adelante">▲</string>
+    <string name="flecha_atras">▼</string>
+    <string name="flecha_izquierda">◀</string>
+    <string name="flecha_derecha">▶</string>
+    <string name="texto_alto">ALTO</string>
+    <string name="desc_adelante">Adelante</string>
+    <string name="desc_atras">Atrás</string>
+    <string name="desc_izquierda">Izquierda</string>
+    <string name="desc_derecha">Derecha</string>
+    <string name="desc_alto">Alto</string>
+
+    <string name="msg_sin_bluetooth">Este celular no tiene Bluetooth</string>
+    <string name="msg_permisos_denegados">Sin los permisos de Bluetooth (Dispositivos cercanos, o Ubicación en Android 11 o menor) la app no puede buscar ni controlar el carro. Concédelos en Ajustes &gt; Apps &gt; RC Car UPIIZ &gt; Permisos.</string>
+    <string name="msg_bluetooth_apagado">Activa el Bluetooth del celular</string>
+    <string name="msg_carro_no_encontrado">No se encontró \'RC Car UPIIZ\'. ¿Está prendido y cerca?</string>
+    <string name="msg_error_busqueda">No se pudo buscar el carro. Apaga y prende el Bluetooth e inténtalo de nuevo.</string>
+    <string name="msg_activa_ubicacion">Activa la Ubicación del celular: Android la necesita para buscar dispositivos Bluetooth.</string>
+    <string name="msg_no_se_pudo_conectar">No se pudo conectar. ¿Está prendido el carro?</string>
+    <string name="msg_reconexion_fallida">No se pudo reconectar. Pulsa Conectar para intentarlo de nuevo.</string>
+    <string name="msg_foto_guardada">Foto guardada en la galería (Pictures/%1$s)</string>
+    <string name="msg_foto_guardada_del_video">Foto guardada desde el video (Pictures/%1$s)</string>
+    <string name="msg_foto_error">No se pudo tomar la foto. ¿Estás en el Wi-Fi RC_CAR_UPIIZ?</string>
+    <string name="msg_permiso_almacenamiento">Sin permiso de almacenamiento no se pueden guardar fotos ni videos.</string>
+    <string name="msg_grabar_sin_video">Primero debe verse el video. Pulsa Recargar video.</string>
+</resources>
