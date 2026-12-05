@@ -1,5 +1,3 @@
-<div align="right">
-
 #  RC Car UPIIZ
 
 ### App Android para controlar un carro a control remoto con cámara en vivo
@@ -14,8 +12,6 @@
 Giovanni Alexis Rodríguez González<br>
 Luis Eduardo Jaime Carrillo<br>
 Esaú Flores Reyes
-
-</div>
 
 ##  Descripción
 
