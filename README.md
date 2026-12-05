@@ -1,4 +1,4 @@
-<div align="center">
+<div align="right">
 
 #  RC Car UPIIZ
 
@@ -14,6 +14,8 @@
 Giovanni Alexis Rodríguez González<br>
 Luis Eduardo Jaime Carrillo<br>
 Esaú Flores Reyes
+
+</div>
 
 ##  Descripción
 
